@@ -1,0 +1,154 @@
+:root {
+  --bg: #FFF8F0;
+  --surface: #FFFFFF;
+  --text: #3A2E27;
+  --text-muted: #7A6A5C;
+  --accent: #A8632A;
+  --border: #EFE0D2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #221A14;
+    --surface: #2C2219;
+    --text: #F5EAE0;
+    --text-muted: #B8A493;
+    --accent: #F0B06E;
+    --border: #4A3B2C;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+header.site {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+header.site .moon {
+  font-size: 24px;
+}
+
+header.site .name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 24px 0 4px;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 4px 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.updated {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+h2 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 36px 0 10px;
+}
+
+p, li {
+  font-size: 16px;
+  color: var(--text);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.summary-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin: 16px 0 8px;
+}
+
+.summary-card ul {
+  margin: 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.card p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.nav-links {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-top: 8px;
+}
+
+footer {
+  margin-top: 48px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
